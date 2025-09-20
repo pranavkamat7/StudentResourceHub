@@ -1,0 +1,150 @@
+.landing-page {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom right, #e3f2fd, #bbdefb00);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  background: white;
+  border-radius: 12px;
+  margin: 20px;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #1565c0;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  font-weight: 500;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #1565c0;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 10px;
+  gap: 10px;
+}
+
+.hero-text {
+  max-width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 36px;
+  color: #0d47a1;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  color: #444;
+  margin-bottom: 25px;
+}
+
+.cta-btn {
+  background: #1565c0;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.cta-btn:hover {
+  background: #0d47a1;
+}
+
+.hero-image img {
+  min-width: 600px;
+  border-radius: 12px;
+  margin-left: 0;
+}
+
+.why-us {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.why-us h2 {
+  font-size: 28px;
+  margin-bottom: 40px;
+  color: #0d47a1;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 250px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: #1565c0;
+}
+
+.card p {
+  font-size: 15px;
+  color: #555;
+}
+
+.footer {
+  background: #1565c0;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: auto;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #1565c0;
+}
+
+.logo img {
+  height: 40px;
+  width: auto;
+}
